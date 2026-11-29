@@ -1,2 +1,1 @@
-# ÉLANZAMA V7 — candidate
-Clé navigateur intégrée. Vérifier restriction HTTP et API Picker dans Google Cloud. Déployer tous les fichiers à la racine. Continuer avec Google, sélectionner uniquement le référentiel ÉLANZAMA si demandé. Mode test : avertissements possibles. Jeton en mémoire, renouvellement nécessaire à expiration. Aucun secret OAuth.
+V8 candidate — conserver V7. Remplacer index.html et ajouter bilbao-v8.svg. SessionStorage : rechargement du même onglet tant que le jeton est valide ; fermeture complète et expiration nécessitent potentiellement Google. Ajout/suppression à tester sur données temporaires. Illustration originale stylisée, non photographie. Ne pas considérer la recette iPhone/OAuth comme validée.
