@@ -4,3 +4,6 @@ Fonctions : lecture des neuf onglets, recherche, indicateurs, liens, modificatio
 
 ## V2 candidate
 Édition des champs des lignes existantes avec contrôle de l'identifiant et de la valeur précédente, puis relecture. Simulateur local sans écriture. Déconnexion. Le contrôle de concurrence n'est pas atomique : éviter les éditions simultanées. Les créations de lignes et l'extension automatique des tables natives restent à implémenter. Aucun test OAuth réel ni déploiement effectué. GitHub Pages depuis un dépôt privé dépend de l'offre GitHub ; ne pas rendre le référentiel public. Tester sur une copie en remplaçant ID dans app.js avant toute écriture réelle.
+
+## V3
+Interface compacte, paramètres OAuth masqués, pictogrammes, manifeste et Apple Touch Icon. Copier tous les fichiers et le dossier icons à la racine. Après déploiement, supprimer l’ancien raccourci iPhone puis Safari > Partager > Sur l’écran d’accueil. Pas de mode hors ligne ; tests Safari et OAuth réels à effectuer.
