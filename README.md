@@ -7,3 +7,5 @@ Fonctions : lecture des neuf onglets, recherche, indicateurs, liens, modificatio
 
 ## V3
 Interface compacte, paramètres OAuth masqués, pictogrammes, manifeste et Apple Touch Icon. Copier tous les fichiers et le dossier icons à la racine. Après déploiement, supprimer l’ancien raccourci iPhone puis Safari > Partager > Sur l’écran d’accueil. Pas de mode hors ligne ; tests Safari et OAuth réels à effectuer.
+
+V4 : CSS, JS, illustration et pictogrammes intégrés dans index.html. Vérifier la mention V4 en bas. OAuth : saisir le client ID Web dans Paramètres ; origine https://bouchard6ril-dev.github.io. Aucun test OAuth réel effectué.
